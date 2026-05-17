@@ -1,0 +1,4 @@
+repository "2d project/2d project@2473925993108@cloud"
+  path "/"
+    br "/main"
+    co "/main"
